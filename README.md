@@ -27,9 +27,12 @@ A modern and responsive frontend website built using HTML, CSS, and JavaScript. 
 ## 📂 Project Structure
 
 ```
-DLight-ACFE/
+Delight Cafe/
 │
 ├── index.html
+├──menu.html
+├──cart.html
+├──contact.html
 ├── style.css
 ├── script.js
 ├── assets/
