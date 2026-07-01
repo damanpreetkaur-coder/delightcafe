@@ -1,6 +1,6 @@
 # 🌟 Delight Cafe
 
-A modern and responsive frontend website built using HTML, CSS, and JavaScript. DLight ACFE focuses on providing an attractive user interface, smooth navigation, and an enhanced user experience across devices.
+A modern and responsive frontend website built using HTML, CSS, and JavaScript. Delight Cafe focuses on providing an attractive user interface, smooth navigation, and an enhanced user experience across devices.
 
 ---
 
